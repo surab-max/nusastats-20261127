@@ -1,8 +1,8 @@
 # NusaStats — Indonesia in numbers
 
 [![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/surab-max/best-national-statistics-site-20261126/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/surab-max/best-national-statistics-site-20261126/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/surab-max/nusastats-20261127/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/surab-max/nusastats-20261127/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 A static national statistics site for **Indonesia**: population, economy, health, education, seven island groups and all 38 provinces, built for the make.fun bounty “Make the best national statistics site”.
 
